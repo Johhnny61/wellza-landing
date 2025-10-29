@@ -14,7 +14,7 @@ export default function HeroSection() {
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${heroImage})` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-r from--sidebar-accent-foreground/90 via--sidebar-accent-foreground/70 to--sidebar-accent-foreground/50" />
+      <div className="absolute inset-0 bg-gradient-to-r from-sidebar-accent-foreground/90 via-sidebar-accent-foreground/70 to-sidebar-accent-foreground/50" />
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-6 text-center text-white">
         <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-6 animate-fade-in">
