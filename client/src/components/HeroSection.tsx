@@ -30,7 +30,7 @@ export default function HeroSection() {
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button 
             size="lg" 
-            variant="outline"
+            variant="secondary"
             className="w-full sm:w-auto text-base md:text-lg px-8"
             onClick={() => scrollToSection('catalog')}
             data-testid="button-view-catalog"
