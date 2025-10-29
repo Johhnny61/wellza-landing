@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
-import logo from "@assets/wellza_logo.png";
+import logo from "@assets/wellza_logo_flat.png";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
