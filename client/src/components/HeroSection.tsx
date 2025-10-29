@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Phone } from "lucide-react";
 import heroImage from "@assets/stock_images/textile_manufacturin_a6a56705.jpg";
-import logo from "@assets/wellza_logo_full.png";
 
 export default function HeroSection() {
   const scrollToSection = (id: string) => {
@@ -19,7 +18,7 @@ export default function HeroSection() {
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-6 text-center text-white">
       <img 
-                  src={logo} 
+                  src="@assets/wellza_logo_full.png"
                   alt="WELLZA Logo" 
                   className="h-full w-full object-cover"
                 />
