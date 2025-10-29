@@ -37,17 +37,17 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="flex items-center justify-between h-16 md:h-20">
-          <button
-      onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-      className="text-white" // Удаляем текстовые стили, так как это теперь изображение
-      data-testid="button-logo"
-    >
-      <img
-        src="https://i.ibb.co/mCz7xM4F/wellza-logo-flat.png" // Ваш путь к логотипу
-        alt="WELLZA Logo" // Описание для доступности
-        className="h-30 md:h-40" // Задаем высоту логотипа. Можете настроить по необходимости
-      />
-    </button>
+          <Button 
+    variant="secondary"
+    className="w-full sm:w-auto text-base md:text-lg 
+               px-8 
+               py-5" // <-- Класс py-3 будет определять высоту
+    onClick={() => scrollToSection('catalog')}
+    data-testid="button-view-catalog"
+>
+    Смотреть каталог
+    <ArrowRight className="ml-2 h-5 w-5" />
+</Button>
 
             <div className="hidden md:flex items-center gap-8">
               {navLinks.map((link) => (
