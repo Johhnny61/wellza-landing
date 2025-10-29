@@ -43,7 +43,7 @@ export default function Navbar() {
       data-testid="button-logo"
     >
       <img
-        src="../../attached_assets/wellza_logo_flat.png" // Ваш путь к логотипу
+        src="https://i.ibb.co/mCz7xM4F/wellza-logo-flat.png" // Ваш путь к логотипу
         alt="WELLZA Logo" // Описание для доступности
         className="h-8 md:h-10" // Задаем высоту логотипа. Можете настроить по необходимости
       />
