@@ -21,7 +21,7 @@ export default function HeroSection() {
       <img 
                   src={logoFull}
                   alt="WELLZA Logo" 
-                  className="h-[100px] w-[200px] center object-cover"
+                  className="h-[300px] w-[500px] mx-auto object-cover"
                 />
         <p className="text-xl md:text-2xl lg:text-3xl mb-4 font-semibold">
           Профессиональный пошив второго слоя одежды
