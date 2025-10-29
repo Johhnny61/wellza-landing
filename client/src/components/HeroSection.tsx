@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Phone } from "lucide-react";
 import heroImage from "@assets/stock_images/textile_manufacturin_a6a56705.jpg";
-import logoFull from "@assets/wellza_logo_full.png";
+import logoFull from "@assets/wellza_full.png";
 
 export default function HeroSection() {
   const scrollToSection = (id: string) => {
