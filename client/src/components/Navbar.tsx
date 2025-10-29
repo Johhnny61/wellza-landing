@@ -48,7 +48,7 @@ export default function Navbar() {
               className="flex items-center"
               data-testid="logo-button"
             >
-              <div className="h-[80px] w-[100px] md:h-[80px] md:w-[100px] overflow-hidden">
+              <div className="h-[80px] w-[100px] md:h-[150px] md:w-[200px] overflow-hidden">
                 <img 
                   src={logo} 
                   alt="WELLZA Logo" 
