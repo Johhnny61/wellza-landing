@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
+import logo from "@assets/wellza_logo_flat.png";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -16,6 +17,11 @@ export default function Navbar() {
   }, []);
 
   const scrollToSection = (id: string) => {
+    if (id === '') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      setIsMobileMenuOpen(false);
+      return;
+    }
     const element = document.getElementById(id);
     element?.scrollIntoView({ behavior: 'smooth' });
     setIsMobileMenuOpen(false);
@@ -37,17 +43,17 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="flex items-center justify-between h-16 md:h-20">
-          <Button 
-    variant="secondary"
-    className="w-full sm:w-auto text-base md:text-lg 
-               px-8 
-               py-5" // <-- Класс py-3 будет определять высоту
-    onClick={() => scrollToSection('catalog')}
-    data-testid="button-view-catalog"
->
-    Смотреть каталог
-    <ArrowRight className="ml-2 h-5 w-5" />
-</Button>
+            <button
+              onClick={() => scrollToSection('')}
+              className="flex items-center h-full"
+              data-testid="logo-button"
+            >
+              <img 
+                src={logo} 
+                alt="WELLZA Logo" 
+                className="h-12 md:h-16 object-contain"
+              />
+            </button>
 
             <div className="hidden md:flex items-center gap-8">
               {navLinks.map((link) => (
