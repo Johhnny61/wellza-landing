@@ -48,11 +48,13 @@ export default function Navbar() {
               className="flex items-center"
               data-testid="logo-button"
             >
-              <img 
-                src={logo} 
-                alt="WELLZA Logo" 
-                className="h-30 md:h-40 object-contain"
-              />
+              <div className="h-[36px] w-[36px] md:h-[44px] md:w-[44px] overflow-hidden">
+                <img 
+                  src={logo} 
+                  alt="WELLZA Logo" 
+                  className="h-full w-full object-cover"
+                />
+              </div>
             </button>
 
             <div className="hidden md:flex items-center gap-8">
