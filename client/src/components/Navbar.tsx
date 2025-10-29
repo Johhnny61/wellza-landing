@@ -51,7 +51,7 @@ export default function Navbar() {
               <img 
                 src={logo} 
                 alt="WELLZA Logo" 
-                className="h-20 md:h-35 object-contain"
+                className="h-[30px] md:h-[40px] object-contain max-h-full"
               />
             </button>
 
