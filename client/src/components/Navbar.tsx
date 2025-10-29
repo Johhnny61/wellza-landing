@@ -45,7 +45,7 @@ export default function Navbar() {
       <img
         src="https://i.ibb.co/mCz7xM4F/wellza-logo-flat.png" // Ваш путь к логотипу
         alt="WELLZA Logo" // Описание для доступности
-        className="h-50 md:h-55" // Задаем высоту логотипа. Можете настроить по необходимости
+        className="h-40 md:h-45" // Задаем высоту логотипа. Можете настроить по необходимости
       />
     </button>
 
