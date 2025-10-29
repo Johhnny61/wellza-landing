@@ -43,7 +43,7 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="flex items-center justify-between h-16 md:h-20">
-            <button
+          <button
               onClick={() => scrollToSection('')}
               className="flex items-center h-full"
               data-testid="logo-button"
@@ -51,7 +51,7 @@ export default function Navbar() {
               <img 
                 src={logo} 
                 alt="WELLZA Logo" 
-                className="h-[32px] md:h-[50px] object-contain max-h-full"
+                className="h-12 md:h-16 object-contain"
               />
             </button>
 
