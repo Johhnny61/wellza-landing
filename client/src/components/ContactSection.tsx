@@ -193,11 +193,11 @@ export default function ContactSection() {
                 <div>
                   <h4 className="font-heading font-semibold mb-1 text-foreground">Телефон</h4>
                   <a 
-                    href="tel:+996702015911" 
+                    href="tel:+996999873941" 
                     className="text-muted-foreground hover:text-secondary transition-colors"
                     data-testid="link-phone"
                   >
-                    +996 702 015 911
+                    +996 999 873 941
                   </a>
                 </div>
               </CardContent>
