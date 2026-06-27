@@ -2,59 +2,59 @@ import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import product1 from "@assets/stock_images/professional_clothin_ce4784b3.jpg";
-import product2 from "@assets/stock_images/professional_clothin_f5522022.jpg";
-import product3 from "@assets/stock_images/professional_clothin_2ee9e94d.jpg";
-import fabric1 from "@assets/stock_images/fabric_texture_close_1590a925.jpg";
-import fabric2 from "@assets/stock_images/fabric_texture_close_3de7c0a0.jpg";
-import fabric3 from "@assets/stock_images/fabric_texture_close_4f788630.jpg";
+import product1 from "@assets/stock_images/пиджак.webp";
+import product2 from "@assets/stock_images/платье.webp  ";
+import product3 from "@assets/stock_images/брюки.webp";
+import fabric1 from "@assets/stock_images/блузка.webp";
+import fabric2 from "@assets/stock_images/костюм.webp";
+import fabric3 from "@assets/stock_images/юбка.webp";
 
 const products = [
   {
     id: 1,
-    title: "Утепленная куртка",
-    category: "Куртки",
+    title: "Пиджак классический",
+    category: "Пиджаки",
     image: product1,
-    description: "Качественная утепленная куртка для холодного сезона"
+    description: "Качественный пиджак для деловых встреч и официальных мероприятий"
   },
   {
     id: 2,
-    title: "Жилет утепленный",
-    category: "Жилеты",
+    title: "Платья",
+    category: "Платья",
     image: product2,
-    description: "Практичный жилет для работы и отдыха"
+    description: "Качественные платья для женщин"
   },
   {
     id: 3,
-    title: "Ветровка спортивная",
-    category: "Куртки",
+    title: "Брюки",
+    category: "Брюки",
     image: product3,
-    description: "Легкая и удобная ветровка для активного отдыха"
+    description: "Качественные брюки для женщин"
   },
   {
     id: 4,
-    title: "Материал премиум",
-    category: "Материалы",
+    title: "Блузки",
+    category: "Блузки",
     image: fabric1,
-    description: "Высококачественные материалы для пошива"
+    description: "Качественные блузки для женщин"
   },
   {
     id: 5,
-    title: "Утеплитель",
-    category: "Материалы",
+    title: "Костюмы",
+    category: "Костюмы",
     image: fabric2,
-    description: "Современные утеплители для одежды"
+    description: "Качественные костюмы для женищин"
   },
   {
     id: 6,
-    title: "Фурнитура",
+    title: "Юбки",
     category: "Материалы",
     image: fabric3,
     description: "Качественная фурнитура для одежды"
   }
 ];
 
-const categories = ["Все", "Куртки", "Жилеты", "Материалы"];
+const categories = ["Все", "Пиджаки", "Платья", "Брюки", "Блузки", "Костюмы", "Юбки"];
 
 export default function CatalogSection() {
   const [activeCategory, setActiveCategory] = useState("Все");
@@ -71,7 +71,7 @@ export default function CatalogSection() {
             Наша продукция
           </h2>
           <p className="text-muted-foreground text-lg md:text-xl">
-            Широкий ассортимент качественной одежды и материалов
+            Широкий ассортимент качественной одежды
           </p>
         </div>
 

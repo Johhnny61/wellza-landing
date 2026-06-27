@@ -17,7 +17,7 @@ export default function Footer() {
             <div className="space-y-3 opacity-90">
               <div className="flex items-start gap-2">
                 <Phone className="h-5 w-5 mt-0.5 flex-shrink-0" />
-                <span>+996 702 015 911</span>
+                <span>+996 999 873 941</span>
               </div>
               <div className="flex items-start gap-2">
                 <MapPin className="h-5 w-5 mt-0.5 flex-shrink-0" />
@@ -40,7 +40,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-primary-foreground/20 pt-8 text-center opacity-75">
-          <p>&copy; 2025 WELLZA. Все права защищены.</p>
+          <p>&copy; 2026 WELLZA. Все права защищены.</p>
         </div>
       </div>
     </footer>
