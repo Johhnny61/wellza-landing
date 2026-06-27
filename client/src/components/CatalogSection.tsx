@@ -6,7 +6,7 @@ import product1 from "@assets/stock_images/пиджак.webp";
 import product2 from "@assets/stock_images/платье.webp  ";
 import product3 from "@assets/stock_images/брюки.webp";
 import fabric1 from "@assets/stock_images/блузка.webp";
-import fabric2 from "@assets/stock_images/костюм.webp";
+import fabric2 from "@assets/stock_images/костюмы.webp";
 import fabric3 from "@assets/stock_images/юбка.webp";
 
 const products = [
